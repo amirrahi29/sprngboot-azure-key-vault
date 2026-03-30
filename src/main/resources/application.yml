@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: Travel-App
+  cloud:
+    azure:
+      keyvault:
+        secret:
+          property-source-enabled: true
+          property-sources:
+            - endpoint: ${AZURE_KEY_VAULT_URI:https://chatkeyvaultapp.vault.azure.net}
+              secret-keys:
+                - username
+                - password
+
+server:
+  port: ${SERVER_PORT:8081}
+
+app:
+  username: ${username:}
+  password: ${password:}
