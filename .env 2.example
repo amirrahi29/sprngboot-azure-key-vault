@@ -1,4 +1,0 @@
-AZURE_KEY_VAULT_URL=https://your-vault-name.vault.azure.net
-KEY_VAULT_USERNAME_SECRET=username
-KEY_VAULT_PASSWORD_SECRET=password
-# PORT=4000
